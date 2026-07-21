@@ -52,7 +52,7 @@ Dive deeper into our official guides to master the ecosystem:
 
 * 📖 **[Learning Guide (LEARN.md)](LEARN.md)** - A structured path to learning the packages.
 * ⚖️ **[Comparison Guide](Comparison%20Guide/Which%20package%20do%20I%20need.md)** - Don't know which package to use? Start here.
-* 🚀 **[Showcase Repository](https://github.com/zaber-dev/laravel-ecosystem-examples/README.md)** - See full SaaS billing, AI credits, and booking systems built with multiple packages.
+* 🚀 **[Showcase Repository](https://github.com/zaber-dev/laravel-ecosystem-examples)** - See full SaaS billing, AI credits, and booking systems built with multiple packages.
 
 ---
 
