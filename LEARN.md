@@ -45,4 +45,4 @@ When an entity requires a strict, multi-step lifecycle (like an order that goes 
 
 Once you understand these four core primitives, we recommend exploring the [Comparison Guide](Comparison%20Guide/Which%20package%20do%20I%20need.md) to solidify when to use one primitive over another. 
 
-Then, check out the [Showcase Repository](../laravel-ecosystem-examples/README.md) to see how these packages combine to form robust architectures for SaaS billing, booking systems, and more.
+Then, check out the [Showcase Repository](https://github.com/zaber-dev/laravel-ecosystem-examples/README.md) to see how these packages combine to form robust architectures for SaaS billing, booking systems, and more.

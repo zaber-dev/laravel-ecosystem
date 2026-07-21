@@ -28,4 +28,4 @@ Use this quick guide to determine which ZaberDev ecosystem package fits your use
 
 That's the beauty of the ecosystem! These primitives are designed to compose elegantly. 
 
-*Check out the [Showcase Repository](../../laravel-ecosystem-examples/README.md) to see how they work together.*
+*Check out the [Showcase Repository](https://github.com/zaber-dev/laravel-ecosystem-examples/README.md) to see how they work together.*
